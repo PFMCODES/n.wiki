@@ -20,10 +20,10 @@ Welcome to the **Nium CLI** Wiki!
 
 | Command      | Description                             |
 |--------------|-----------------------------------------|
-| `n init`     | Initializes a new project               |
-| `n build`    | Builds the project (auto-detects logic) |
-| `n settings` | Displays your current Nium config       |
-| `n --help`   | Displays all available commands         |
+| `nium init`     | Initializes a new project               |
+| `nium build`    | Builds the project (auto-detects logic) |
+| `nium settings` | Displays your current Nium config       |
+| `nium --help`   | Displays all available commands         |
 
 ---
 
